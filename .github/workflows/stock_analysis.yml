@@ -25,8 +25,7 @@ jobs:
       - name: ▶️ 运行 main.py
         run: python main.py
 
-      - name: 📢 推送通知
-        uses: g14a/push-plus@v1
-        with:
-          token: ${{ secrets.PUSHPLUS_TOKEN }}
-          content: "股票分析运行完成"
+     - name: 📢 推送通知
+  uses: pushplus/pushplus-action@v1  # 修改为这一行
+  with:
+    token: ${{ secrets.PUSHPLUS_TOKEN }}
